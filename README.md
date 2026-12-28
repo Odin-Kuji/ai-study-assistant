@@ -1,8 +1,37 @@
 # AI Study Assistant
 
-React/Vite frontend with an Express backend for uploading a PDF and asking
-Gemini questions about its text. Questions include recent conversation history;
-returned page references are checked against the supplied document pages.
+An AI-powered full-stack web application that helps students understand and explore PDF documents through conversational questions and answers.
+
+## Preview
+
+![AI Study Assistant Dashboard](screenshots/dashboard.png)
+
+## Features
+
+- PDF upload and automatic text extraction
+- AI-powered document-based questions and answers
+- Conversational context for follow-up questions
+- Page references checked against available document pages
+- Input validation and error handling
+- API rate limiting and configurable usage limits
+- 12 automated backend tests
+
+## Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Frontend | React, JavaScript, Vite, CSS |
+| Backend | Node.js, Express |
+| Artificial Intelligence | Google Gemini API |
+| PDF Processing | Multer, pdf-parse |
+| Security | CORS, Express Rate Limit, Environment Variables |
+| Testing | Node.js Test Runner |
+
+## Project Architecture
+
+Browser → React Frontend → Express REST API → Gemini API
+
+The backend extracts PDF content, validates requests and communicates with Gemini without exposing the API key to the browser. 
 
 ## Local setup
 
